@@ -11,7 +11,7 @@ class AdminUserSeeder extends Seeder
     public function run(): void
     {
         DB::table('users')->updateOrInsert(
-            ['email' => 'admin@gmail.com'], // cek jika sudah ada
+            ['email' => 'admin@gmail.com'], 
             [
                 'name' => 'Admin',
                 'password' => Hash::make('admin123'),
